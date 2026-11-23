@@ -755,11 +755,11 @@
         base_reverse {
             display-name = "Base_reverse";
             bindings = <
-&mm_ea            &mm_n1         &mm_n2       &mm_n3      &mm_n4     &mm_n5  &kp PSCRN                                                                  &mo 13     &mm_n6  &mm_n7    &mm_n8  &mm_n9  &mm_n0            &kp BSLH
-&kp EQUAL         &kp Q          &kp W        &kp E       &kp R      &kp T   &kp INS                                                                    &kp DEL    &kp Y   &kp U     &kp I   &kp O   &kp P             &kp MINUS
-&hml LCTRL GRAVE  &kp A          &kp S        &kp D       &kp F      &kp G   &kp LT     &kp LCTRL      &kp LALT       &kp TAB                &kp ESC    &kp GT     &kp H   &kp J     &kp K   &kp L   &kp SEMI          &hmr LCTRL SQT
-&custom_shift     &hml LSHIFT Z  &kp X        &kp C       &kp V      &kp B                             &kp LGUI       &kp LS(LA(LG(LCTRL)))                        &kp N   &kp M     &cc     &dd     &hmr LSHIFT FSLH  &custom_shift
-&mo 12            &kp PG_UP      &pgdn_prcnt  &left_amps  &kp RIGHT          &kp BSPC   &custom_shift  &kp LANG2      &kp LANG1              &kp ENTER  &kp SPACE          &kp DOWN  &up_lt  &lc_gt  &mkp RCLK         &mo 12
+&mm_ea            &mm_n1             &mm_n2    &mm_n3    &mm_n4     &mm_n5  &kp PSCRN                                                                  &mo 13           &mm_n6  &mm_n7    &mm_n8  &mm_n9    &mm_n0                &kp BSLH
+&kp EQUAL         &kp Q              &kp W     &kp E     &kp R      &kp T   &kp INS                                                                    &kp DEL          &kp Y   &kp U     &kp I   &kp O     &kp P                 &kp MINUS
+&hml LCTRL GRAVE  &kp A              &kp S     &kp D     &kp F      &kp G   &kp LT     &kp LCTRL      &kp LALT       &kp TAB                &kp ESC    &kp PRINTSCREEN  &kp H   &kp J     &kp K   &kp L     &kp SEMI              &hmr LCTRL SQT
+&mm_lp            &hml LC(LSHIFT) Z  &kp X     &kp C     &kp V      &kp B                             &kp LGUI       &kp LS(LA(LG(LCTRL)))                              &kp N   &kp M     &cc     &dd       &hmr LC(LSHIFT) FSLH  &mm_ga
+&mo 12            &kp LALT           &kp LGUI  &kp LEFT  &kp RIGHT          &kp BSPC   &custom_shift  &kp LANG2      &kp LANG1              &kp ENTER  &kp SPACE                &kp DOWN  &kp UP  &kp LGUI  &kp LALT              &mo 12
             >;
         };
 
@@ -845,11 +845,11 @@
 
         fn_num_jis {
             bindings = <
-&trans           &kp F1                &kp F2            &kp F3           &kp F4           &kp F5     &trans                                           &trans  &kp F6    &kp F7              &kp F8           &kp F9           &kp F10                &kp F11
-&kp LS(SEMI)     &kp N1                &kp N2            &kp N3           &kp N4           &kp N5     &trans                                           &trans  &kp N6    &kp N7              &kp N8           &kp N9           &kp N0                 &kp LS(INT1)
-&hml LCTRL PLUS  &kp HASH              &kp RBKT          &kp RBRC         &kp STAR         &kp DQT    &trans  &trans  &trans      &kp LS(TAB)  &trans  &trans  &kp INT3  &kp LPAR            &kp PIPE         &kp BSLH         &kp SQT                &hmr LCTRL AT
-&kp LT           &hml LC(LSHIFT) EXCL  &hml_mod 12 LBKT  &hml LALT PRCNT  &hml LGUI CARET  &kp EQUAL                  &trans      &trans                       &kp DLLR  &hmr LGUI LS(INT3)  &hmr LALT COMMA  &hmr_mod 12 DOT  &hmr LC(LSHIFT) QMARK  &kp GT
-&trans           &trans                &trans            &trans           &trans                      &trans  &trans  &trans      &trans       &trans  &trans            &trans              &trans           &trans           &trans                 &trans
+&trans           &kp F1                &kp F2            &kp F3           &kp F4           &kp F5     &trans                                           &trans  &kp F6    &kp F7                &kp F8           &kp F9           &kp F10                &kp F11
+&kp LS(SEMI)     &kp N1                &kp N2            &kp N3           &kp N4           &kp N5     &trans                                           &trans  &kp N6    &kp N7                &kp N8           &kp N9           &kp N0                 &kp LS(INT1)
+&hml LCTRL PLUS  &kp HASH              &kp RBKT          &kp RBRC         &kp STAR         &kp DQT    &trans  &trans  &trans      &kp LS(TAB)  &trans  &trans  &kp INT3  &kp LPAR              &kp PIPE         &kp BSLH         &kp SQT                &hmr LCTRL AT
+&kp LT           &hml LC(LSHIFT) EXCL  &hml_mod 12 LBKT  &hml LALT PRCNT  &hml LGUI CARET  &kp EQUAL                  &trans      &trans                       &kp DLLR  &hmr (LGUI) LS(INT3)  &hmr LALT COMMA  &hmr_mod 12 DOT  &hmr LC(LSHIFT) QMARK  &kp GT
+&trans           &trans                &trans            &trans           &trans                      &trans  &trans  &trans      &trans       &trans  &trans            &trans                &trans           &trans           &trans                 &trans
             >;
 
             label = "Fn_Num_Jis";
