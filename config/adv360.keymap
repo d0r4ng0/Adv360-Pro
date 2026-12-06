@@ -736,7 +736,24 @@
         };
     };
 
-    combos { compatible = "zmk,combos"; };
+    combos {
+        compatible = "zmk,combos";
+
+        lang1 {
+            bindings = <&kp LANG1>;
+            key-positions = <42 43>;
+        };
+
+        lang2 {
+            bindings = <&kp LANG2>;
+            key-positions = <31 30>;
+        };
+
+        esc {
+            bindings = <&kp ESC>;
+            key-positions = <41 42>;
+        };
+    };
 
     keymap {
         compatible = "zmk,keymap";
