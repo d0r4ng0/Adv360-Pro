@@ -850,11 +850,11 @@
 
         fn_num {
             bindings = <
-&trans            &kp F1                &kp F2          &kp F3           &kp F4          &kp F5    &trans                                      &trans  &kp F6     &kp F7          &kp F8           &kp F9           &kp F10                &kp F11
-&kp PLUS          &kp N1                &kp N2          &kp N3           &kp N4          &kp N5    &trans                                      &trans  &kp N6     &kp N7          &kp N8           &kp N9           &kp N0                 &kp UNDER
-&hml LCTRL TILDE  &kp CARET             &kp LBKT        &kp LBRC         &kp LPAR        &kp DLLR  &trans  &trans  &trans      &trans  &trans  &trans  &kp BSLH   &kp RPAR        &kp RBRC         &kp RBKT         &kp COLON              &hmr LCTRL DQT
-&kp LT            &hml LC(LSHIFT) EXCL  &hml_mod 12 AT  &hml LALT PRCNT  &hml LGUI AMPS  &kp HASH                  &trans      &trans                  &kp ASTRK  &hmr LGUI PIPE  &hmr LALT COMMA  &hmr_mod 12 DOT  &hmr LC(LSHIFT) QMARK  &kp GT
-&trans            &trans                &trans          &trans           &trans                    &trans  &trans  &trans      &trans  &trans  &trans             &trans          &trans           &trans           &trans                 &trans
+&trans            &kp F1                &kp F2          &kp F3           &kp F4          &kp F5     &trans                                      &trans  &kp F6    &kp F7          &kp F8           &kp F9           &kp F10                &kp F11
+&kp PLUS          &kp N1                &kp N2          &kp N3           &kp N4          &kp N5     &trans                                      &trans  &kp N6    &kp N7          &kp N8           &kp N9           &kp N0                 &kp UNDER
+&hml LCTRL TILDE  &kp HASH              &kp LBKT        &kp LBRC         &kp LPAR        &kp STAR   &trans  &trans  &trans      &trans  &trans  &trans  &kp BSLH  &kp RPAR        &kp RBRC         &kp RBKT         &kp COLON              &hmr LCTRL DQT
+&kp LT            &hml LC(LSHIFT) EXCL  &hml_mod 12 AT  &hml LALT PRCNT  &hml LGUI AMPS  &kp CARET                  &trans      &trans                  &kp DLLR  &hmr LGUI PIPE  &hmr LALT COMMA  &hmr_mod 12 DOT  &hmr LC(LSHIFT) QMARK  &kp GT
+&trans            &trans                &trans          &trans           &trans                     &trans  &trans  &trans      &trans  &trans  &trans            &trans          &trans           &trans           &trans                 &trans
             >;
 
             label = "Fn_Num";
@@ -862,11 +862,11 @@
 
         fn_num_jis {
             bindings = <
-&trans           &kp F1                &kp F2            &kp F3           &kp F4           &kp F5    &trans                                      &trans  &kp F6    &kp F7                &kp F8           &kp F9           &kp F10                &kp F11
-&kp LS(SEMI)     &kp N1                &kp N2            &kp N3           &kp N4           &kp N5    &trans                                      &trans  &kp N6    &kp N7                &kp N8           &kp N9           &kp N0                 &kp LS(INT1)
-&hml LCTRL PLUS  &kp EQUAL             &kp RBKT          &kp RBRC         &kp STAR         &kp DLLR  &trans  &trans  &trans      &trans  &trans  &trans  &kp INT3  &kp LPAR              &kp PIPE         &kp BSLH         &kp DLLR               &hmr LCTRL AT
-&kp LT           &hml LC(LSHIFT) EXCL  &hml_mod 12 LBKT  &hml LALT PRCNT  &hml LGUI CARET  &kp HASH                  &trans      &trans                  &kp DQT   &hmr (LGUI) LS(INT3)  &hmr LALT COMMA  &hmr_mod 12 DOT  &hmr LC(LSHIFT) QMARK  &kp GT
-&trans           &trans                &trans            &trans           &trans                     &trans  &trans  &trans      &trans  &trans  &trans            &trans                &trans           &trans           &trans                 &trans
+&trans           &kp F1                &kp F2            &kp F3           &kp F4           &kp F5     &trans                                      &trans  &kp F6    &kp F7                &kp F8           &kp F9           &kp F10                &kp F11
+&kp LS(SEMI)     &kp N1                &kp N2            &kp N3           &kp N4           &kp N5     &trans                                      &trans  &kp N6    &kp N7                &kp N8           &kp N9           &kp N0                 &kp LS(INT1)
+&hml LCTRL PLUS  &kp HASH              &kp RBKT          &kp RBRC         &kp STAR         &kp DQT    &trans  &trans  &trans      &trans  &trans  &trans  &kp INT3  &kp LPAR              &kp PIPE         &kp BSLH         &kp COLON              &hmr LCTRL AT
+&kp LT           &hml LC(LSHIFT) EXCL  &hml_mod 12 LBKT  &hml LALT PRCNT  &hml LGUI CARET  &kp EQUAL                  &trans      &trans                  &kp DLLR  &hmr (LGUI) LS(INT3)  &hmr LALT COMMA  &hmr_mod 12 DOT  &hmr LC(LSHIFT) QMARK  &kp GT
+&trans           &trans                &trans            &trans           &trans                      &trans  &trans  &trans      &trans  &trans  &trans            &trans                &trans           &trans           &trans                 &trans
             >;
 
             label = "Fn_Num_Jis";
